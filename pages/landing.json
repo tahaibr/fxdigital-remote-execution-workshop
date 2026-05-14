@@ -1,0 +1,46 @@
+{
+  "bbc-logo": {
+    "default": {
+      "elementIdentifier": "01_landing/bbc-logo.png",
+      "identifierType": "image"
+    }
+  },
+  "continue-text": {
+    "default": {
+      "elementIdentifier": "01_landing/continue-text.png",
+      "identifierType": "text",
+      "text": "To continue, sign in using one of the following options"
+    }
+  },
+  "lets-get-watching-text": {
+    "default": {
+      "elementIdentifier": "01_landing/lets-get-watching-text.png",
+      "identifierType": "text",
+      "text": "Let's get you watching"
+    }
+  },
+  "sign-in-with-mobile-focussed": {
+    "default": {
+      "elementIdentifier": "01_landing/sign-in-with-mobile-focussed.png",
+      "identifierType": "image"
+    }
+  },
+  "sign-in-with-mobile-unfocussed": {
+    "default": {
+      "elementIdentifier": "01_landing/sign-in-with-mobile-unfocussed.png",
+      "identifierType": "image"
+    }
+  },
+  "sign-in-with-remote-focussed": {
+    "default": {
+      "elementIdentifier": "01_landing/sign-in-with-remote-focussed.png",
+      "identifierType": "image"
+    }
+  },
+  "sign-in-with-remote-unfocussed": {
+    "default": {
+      "elementIdentifier": "01_landing/sign-in-with-remote-unfocussed.png",
+      "identifierType": "image"
+    }
+  }
+}

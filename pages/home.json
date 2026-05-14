@@ -1,0 +1,44 @@
+{
+  "sidebar-home-focussed": {
+    "default": {
+      "elementIdentifier": "02_home/sidebar-home-focussed.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  },
+  "sidebar-expanded": {
+    "default": {
+      "elementIdentifier": "02_home/sidebar-expanded.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  },
+  "settings-focussed": {
+    "default": {
+      "elementIdentifier": "02_home/settings-focussed.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  },
+  "channels-focussed": {
+    "default": {
+      "elementIdentifier": "02_home/channels-focussed.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  },
+  "search-focussed": {
+    "default": {
+      "elementIdentifier": "02_home/search-focussed.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  },
+  "exit-iplayer-prompt": {
+    "default": {
+      "elementIdentifier": "02_home/exit-iplayer-prompt.png",
+      "identifierType": "image",
+      "mismatch": 0.0
+    }
+  }
+}

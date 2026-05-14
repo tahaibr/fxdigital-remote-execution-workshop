@@ -1,0 +1,41 @@
+{
+  "default": {
+    "paths": ["./features/*.feature"],
+    "worldParameters": {
+      "engine": {
+        "type": "appium",
+        "options": {
+          "path": "/wd/hub",
+          "port": 4769,
+          "capabilities": {
+            "platformName": "Android",
+            "appium:automationName": "UIAutomator2",
+            "appium:appPackage": "uk.co.bbc.iplayer",
+            "appium:appActivity": "uk.co.bbc.MainActivity",
+            "appium:udid": "172.16.102.54:5555",
+            "appium:forceAppLaunch": true,
+            "appium:newCommandTimeout": 0
+          },
+          "hostname": "172.16.100.162"
+        }
+      },
+      "timeout": 60000,
+      "sleepAfterPress": 1000,
+      "elementType": "default",
+      "misMatchThreshold": 13,
+      "raveConfig": {
+        "duration": 10,
+        "stream": "http://172.16.102.62/12.flv",
+        "type": "flv"
+      },
+      "testManagement": ["testvault"],
+      "analytics": {
+        "project": "bbc",
+        "device": {
+          "make": "Amazon",
+          "model": "Firestick-OS8"
+        }
+      }
+    }
+  }
+}
